@@ -1,4 +1,5 @@
 # The docsite image (applications/docsite/deploy/Dockerfile) carries only the
-# built site; nothing else of the repository is sent to the build.
+# built site and the script that lists its pages; nothing else is sent to the build.
 *
 !build/site
+!applications/docsite/deploy/sitemap.py
